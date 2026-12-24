@@ -1,0 +1,1 @@
+                                              g++ -std=c++14 -O2 -fpermissive   RayTraceKd/*.cpp   DataStructs/*.cpp   Graphics/*.cpp   OpenglRender/*.cpp   RaytraceMgr/*.cpp   VrMath/*.cpp   -o RayTraceKd.exe -lglut -lGL -lGLU -lm
